@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.linuxnetworklab.ThermalLab</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Thermal Lab</name>
+  <summary>Live temperature controller for Linux AIO pump displays</summary>
+  <description>
+    <p>
+      Thermal Lab is an unofficial, open-source Linux desktop utility by Linux
+      Network Lab that drives compatible USB HID liquid cooler digital displays
+      (USB 2e3c:0a12, such as the Enermax LIQMAX IV and LIQTECH XTR series).
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Alternates cleanly between live GPU and CPU temperatures with configurable timing</li>
+      <li>Optional Fan / Pump RPM display via Linux hwmon sensors</li>
+      <li>Zero-overhead NVIDIA NVML and AMD/Intel DRM GPU temperature reading</li>
+      <li>Celsius and Fahrenheit support</li>
+      <li>Runs quietly in the background and starts automatically at login</li>
+    </ul>
+    <p>
+      Thermal Lab is an independent community project and is not affiliated with
+      or endorsed by Enermax.
+    </p>
+  </description>
+  <developer id="io.github.linuxnetworklab">
+    <name>Linux Network Lab</name>
+  </developer>
+  <launchable type="desktop-id">io.github.linuxnetworklab.ThermalLab.desktop</launchable>
+  <url type="homepage">https://github.com/LinuxNetworkLab/thermal-lab</url>
+  <url type="bugtracker">https://github.com/LinuxNetworkLab/thermal-lab/issues</url>
+  <content_rating type="oars-1.1" />
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+  </categories>
+  <keywords>
+    <keyword>Thermal</keyword>
+    <keyword>AIO</keyword>
+    <keyword>Cooler</keyword>
+    <keyword>Temperature</keyword>
+    <keyword>Hardware</keyword>
+  </keywords>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <releases>
+    <release version="1.0.0" date="2026-12-31">
+      <description>
+        <p>Initial release with live pump-head preview, configurable GPU/CPU rotation, sensor picker, and background startup support.</p>
+      </description>
+    </release>
+  </releases>
+</component>

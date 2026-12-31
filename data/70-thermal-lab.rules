@@ -1,0 +1,4 @@
+# Allow desktop user access to compatible USB HID AIO pump displays (2e3c:0a12)
+# Must be numbered < 73 so systemd's 73-seat-late.rules applies TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2e3c", ATTRS{idProduct}=="0a12", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2e3c", ATTRS{idProduct}=="0a12", MODE="0660", TAG+="uaccess"

@@ -1,0 +1,23 @@
+# Maintainer: Linux Network Lab <https://github.com/LinuxNetworkLab>
+pkgname=thermal-lab
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="GTK4 app to show live GPU and CPU temperatures on compatible USB HID AIO pump displays"
+arch=('x86_64')
+url="https://github.com/LinuxNetworkLab/thermal-lab"
+license=('GPL-3.0-or-later')
+depends=('gtk4' 'libadwaita')
+makedepends=('gcc' 'pkgconf')
+source=("$pkgname-$pkgver.tar.gz::${url}/archive/v${pkgver}.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "$pkgname-$pkgver"
+  make PREFIX=/usr
+}
+
+package() {
+  cd "$pkgname-$pkgver"
+  make install PREFIX=/usr DESTDIR="$pkgdir"
+  install -Dm644 data/70-thermal-lab.rules "$pkgdir/usr/lib/udev/rules.d/70-thermal-lab.rules"
+}

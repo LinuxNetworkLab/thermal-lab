@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Thermal Lab
+GenericName=AIO Pump Display Controller
+Comment=Show live GPU and CPU temperatures on compatible USB HID AIO pump displays
+Exec=thermal-lab
+Icon=io.github.linuxnetworklab.ThermalLab
+Terminal=false
+Categories=System;Monitor;GTK;
+Keywords=Thermal;Lab;AIO;Cooler;Temperature;GPU;CPU;Display;Enermax;LIQMAX;LIQTECH;
+StartupNotify=true
+StartupWMClass=io.github.linuxnetworklab.ThermalLab

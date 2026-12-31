@@ -1,0 +1,25 @@
+app-id: io.github.linuxnetworklab.ThermalLab
+runtime: org.gnome.Platform
+runtime-version: '48'
+sdk: org.gnome.Sdk
+command: thermal-lab
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=all
+  - --filesystem=/sys/class/hwmon:ro
+  - --filesystem=/sys/class/hidraw:ro
+  - --filesystem=/sys/class/drm:ro
+  - --filesystem=xdg-config/autostart:create
+  - --talk-name=org.freedesktop.portal.Background
+
+modules:
+  - name: thermal-lab
+    buildsystem: simple
+    build-commands:
+      - make PREFIX=/app
+      - make install PREFIX=/app
+    sources:
+      - type: dir
+        path: ../..
