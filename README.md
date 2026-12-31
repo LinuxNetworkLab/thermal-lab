@@ -42,16 +42,6 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
 *(The rule is numbered `70` — below `73-seat-late.rules` — so systemd applies `TAG+="uaccess"` automatically.)*
 
-## Packaging & Distribution
-
-### Flatpak / Flathub
-1. Add a screenshot of Thermal Lab running on your desktop to your repository and reference it in `<screenshots>` inside `data/io.github.linuxnetworklab.ThermalLab.metainfo.xml`.
-2. Build and test locally (requires `flatpak-builder` and `org.gnome.Sdk//48`):
-   ```bash
-   flatpak-builder --user --install --force-clean build-dir packaging/flatpak/io.github.linuxnetworklab.ThermalLab.yml
-   flatpak run io.github.linuxnetworklab.ThermalLab
-   ```
-3. Submit to [Flathub](https://docs.flathub.org/docs/for-app-authors/submission/) using the manifest in `packaging/flatpak/`.
 
 ### Arch Linux / CachyOS (AUR)
 A ready-to-use `PKGBUILD` is in `packaging/aur/PKGBUILD`. Tag a `v1.0.0` release on GitHub, update `sha256sums`, and build with `makepkg -si`.
